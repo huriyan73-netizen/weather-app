@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mausam · Today</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="phone-frame">
+      <div class="search-row">
+        <input type="text" id="city-input" placeholder="Search city (e.g. Lahore)..." />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <div class="header-row">
+        <div>
+          <p class="location-label">📍 YOUR LOCATION</p>
+          <h1 id="city-name">Lahore</h1>
+        </div>
+        <div class="unit-toggle" role="group" aria-label="Temperature unit">
+          <button id="c-btn" class="unit-btn active" type="button">°C</button>
+          <button id="f-btn" class="unit-btn" type="button">°F</button>
+        </div>
+      </div>
+
+      <section class="hero-card">
+        <div class="hero-left">
+          <span id="date-badge" class="date-badge">THU, 3 DEC</span>
+          <p id="temp">22°</p>
+          <p id="condition">Mostly sunny</p>
+          <p id="hi-lo">H: 24° &nbsp; L: 12°</p>
+        </div>
+
+        <div class="hero-right" id="hero-art" aria-hidden="true">
+          <div class="sun-disc"></div>
+          <div class="cloud-puff"></div>
+        </div>
+
+        <div class="hero-footer">
+          <span id="feels-like">Feels like 23°</span>
+          <span id="daylight-info">Daylight until 5:00 PM</span>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Hour by hour</h2>
+          <span class="sub-label">NEXT 6 HOURS</span>
+        </div>
+        <div id="hourly-list"></div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Next 3 days</h2>
+          <span class="sub-label">LOW / HIGH</span>
+        </div>
+        <div id="daily-list"></div>
+      </section>
+
+      <section class="metrics-grid">
+        <div class="metric-card">
+          <span class="metric-icon">🌬️</span>
+          <div>
+            <p class="metric-label">WIND</p>
+            <p id="wind">9 km/h</p>
+          </div>
+        </div>
+        <div class="metric-card">
+          <span class="metric-icon">💧</span>
+          <div>
+            <p class="metric-label">HUMIDITY</p>
+            <p id="humidity">46%</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
